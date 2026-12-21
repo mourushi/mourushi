@@ -1,6 +1,7 @@
 Hi, I'm Mourushi 👋
 
 Business & Data Analyst | Fashion Technology | Sustainability
+
 I work at the intersection of business, technology, and sustainability, with experience in supply-chain innovation, and sustainability-focused technology.
 
 I'm currently expanding my analytical skill set, focusing on using data to understand business performance, identify operational patterns, and support informed decision-making.
